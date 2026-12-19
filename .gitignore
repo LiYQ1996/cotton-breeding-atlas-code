@@ -1,0 +1,25 @@
+# inputs and generated files are not tracked
+data/*
+!data/README.md
+output/
+
+# analysis outputs written next to the scripts
+analysis/**/*.tsv
+analysis/**/*.csv
+analysis/**/*.json
+analysis/**/*.jsonl
+analysis/**/*.txt
+analysis/**/*.log
+analysis/**/*.xlsx
+analysis/**/*.png
+analysis/**/*.svg
+analysis/**/*.pdf
+analysis/**/*.db
+
+# credentials
+.env
+*.key
+
+__pycache__/
+*.pyc
+.DS_Store
