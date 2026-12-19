@@ -122,7 +122,7 @@ def mm_ax(x, y, w, h):
 axA = mm_ax(12, 10, 66, 60)
 axC = mm_ax(132, 10, 47, 40)
 for x, lab in ((1, "A"), (120, "B")):
-    fig.text(x / FW, 1 - 2 / FH, lab, fontsize=8, fontweight="bold", va="top")
+    fig.text(x / FW, 1 - 2 / FH, lab, fontsize=10, fontweight="bold", va="top")
 
 scatter_pcs(axA, 1, 2)
 handles = [Line2D([0], [0], marker="o", ls="", color=COL[g], markersize=3.5,

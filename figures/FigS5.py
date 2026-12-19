@@ -122,7 +122,7 @@ def mm_ax(x, y, w, h):
 
 
 def letter(x, y, s):
-    fig.text(x / FW, y / FH, s, fontsize=8, fontweight="bold", va="top", ha="left")
+    fig.text(x / FW, y / FH, s, fontsize=10, fontweight="bold", va="top", ha="left")
 
 
 def call_matrix(ax, M, cols, xlabel, ylabel):

@@ -132,7 +132,7 @@ def new_fig(w=FW, h=FH):
 
 
 def letter(f, x, y, s, w=FW, h=FH):
-    f.text(x / w, y / h, s, fontsize=8, fontweight="bold", va="top", ha="left")
+    f.text(x / w, y / h, s, fontsize=10, fontweight="bold", va="top", ha="left")
 
 
 # ------------------------------------------------------------------ panel d candidates

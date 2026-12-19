@@ -191,7 +191,7 @@ def mm_ax(x, y, w, h, **kw):
 
 
 def letter(x, y, s):
-    fig.text(x / FW, y / FH, s, fontsize=8, fontweight="bold", va="top", ha="left")
+    fig.text(x / FW, y / FH, s, fontsize=10, fontweight="bold", va="top", ha="left")
 
 
 # 2 x 2 grid: top row a (scatter) & b (coloc matrix); bottom row c (coupling network) & d (LP hubs)

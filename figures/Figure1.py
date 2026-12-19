@@ -50,7 +50,7 @@ OUT = os.path.join(OUT_DIR, "Figure1")
 
 
 def panel_label(ax, lab, x=-0.08, y=1.0):
-    ax.text(x, y, lab, transform=ax.transAxes, fontsize=8, fontweight="bold", ha="left", va="bottom")
+    ax.text(x, y, lab, transform=ax.transAxes, fontsize=10, fontweight="bold", ha="left", va="bottom")
 
 
 COH_DISP = {"DXM": "DXM1688", "FL258": "FL258", "HZG": "HZG486", "MAGIC": "MAGIC920",

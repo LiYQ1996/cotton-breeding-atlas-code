@@ -109,7 +109,7 @@ def mm_ax(x, y, w, h):
 
 
 def letter(x, y, s):
-    fig.text(x / FW, y / FH, s, fontsize=8, fontweight="bold", va="top", ha="left")
+    fig.text(x / FW, y / FH, s, fontsize=10, fontweight="bold", va="top", ha="left")
 
 
 # ---- a: UpSet
@@ -162,7 +162,7 @@ axs.spines["left"].set_visible(False)
 axs.set_xlabel("Loci")
 
 # ---- b: cohort pairs
-letter(124, FH - 1, "B")
+letter(122, FH - 1, "B")
 axb = mm_ax(138, 41, 41, 41)
 Mq = np.full((nrow, nrow), np.nan)
 for i in range(nrow):
@@ -188,7 +188,7 @@ for s_ in axb.spines.values():
     s_.set_visible(False)
 
 # ---- c: records also detected by another cohort
-letter(124, 29, "C")
+letter(122, 29, "C")
 axc = mm_ax(160, 11, 19, 15)
 yy = np.arange(len(GROUPS))
 axc.barh(yy, cc.pct, height=0.6, color=DARK, lw=0)

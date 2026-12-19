@@ -136,7 +136,7 @@ def mm_ax(x, y, w, h):
 
 
 def letter(x, y, s):
-    fig.text(x / FW, y / FH, s, fontsize=8, fontweight="bold", va="top", ha="left")
+    fig.text(x / FW, y / FH, s, fontsize=10, fontweight="bold", va="top", ha="left")
 
 
 R1, R2, H = 66, 11, 34
@@ -202,7 +202,7 @@ axc.legend(handles=[Patch(color=DARK, label="FS, FM, SI, VW"), Patch(color=LIGHT
            columnspacing=0.8, borderaxespad=0.3)
 
 # ---- d: clusters by frequency class
-letter(1, R2 + H + 6, "D")
+letter(1, R2 + H + 7, "D")
 axd = mm_ax(34, R2, 30, H)
 cls_cols = [("below_0.5", "< 0.5", DARK), ("0.5_to_0.8", "0.5–0.8", MID), ("at_or_above_0.8", "≥ 0.8", LIGHT)]
 yd = np.arange(6)
@@ -248,12 +248,12 @@ def focal_panel(ax, D, xlab, ylab, p, ntxt):
 
 
 # ---- e, f: focal tests
-letter(80, R2 + H + 6, "E")
+letter(80, R2 + H + 7, "E")
 axe = mm_ax(94, R2, H, H)
 focal_panel(axe, LP[LP.win != 0], "Change, antagonistic partners", "Change, lint percentage",
             p_lp, f"{(LP.win == 1).sum()} of {(LP.win != 0).sum()} hubs")
 axe.scatter(LP[LP.win == 0].partners, LP[LP.win == 0].focal, s=14, marker="x", color=MID, lw=0.7, zorder=3)
-letter(136, R2 + H + 6, "F")
+letter(136, R2 + H + 7, "F")
 axf = mm_ax(146, R2, H, H)
 focal_panel(axf, MAT, "Change, micronaire", "Change, fiber maturity", p_mat,
             f"{(MAT.win == 1).sum()} of {len(MAT)} hubs")
